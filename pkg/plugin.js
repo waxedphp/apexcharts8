@@ -1,8 +1,8 @@
 
 ;(function ( $, window, document, undefined ) {
 
-    var pluginName = 'apexcharts',
-        _search = '.waxed-apexcharts',
+    var pluginName = 'apexcharts8',
+        _search = '.waxed-apexcharts8',
         _api = [],
         defaults = {
             propertyName: "value"

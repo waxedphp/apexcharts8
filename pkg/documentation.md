@@ -1,4 +1,4 @@
-# Apexcharts
+# Apexcharts8
 
 Modern & Interactive Open-source Charts.
 
@@ -12,7 +12,7 @@ See [https://apexcharts.com/license](https://apexcharts.com/license)
 ### PHP:
 
 ```php
-use \Waxedphp\Apexcharts\Setter as Apexcharts;
+use \Waxedphp\Apexcharts8\Setter as Apexcharts;
 
 $pie = new Apexcharts($this->waxed);
 $pie->chart->setHeight('400px');
@@ -52,22 +52,22 @@ $this->waxed->pick('section1')->display([
 
 <div class="">
   <div>
-    <div class="waxed-apexcharts dark sg-col-1-4"
+    <div class="waxed-apexcharts8 dark sg-col-1-4"
     data-name="data.payload1"
     data-type="donut"
     ></div>
   </div><div>
-    <div class="waxed-apexcharts dark sg-col-1-4"
+    <div class="waxed-apexcharts8 dark sg-col-1-4"
     data-name="data.payload2"
     data-type="bar"
     ></div>
   </div><div>
-    <div class="waxed-apexcharts dark sg-col-1-4"
+    <div class="waxed-apexcharts8 dark sg-col-1-4"
     data-name="data.payload3"
     data-type="rangeBar"
     ></div>
   </div><div>
-    <div class="waxed-apexcharts dark sg-col-1-4"
+    <div class="waxed-apexcharts8 dark sg-col-1-4"
     data-name="data.payload4"
     data-type="line"
     ></div>
