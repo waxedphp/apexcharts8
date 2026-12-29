@@ -1,5 +1,5 @@
 <?php
-namespace Waxedphp\Apexcharts\Php;
+namespace Waxedphp\Apexcharts8\Php;
 
 use \Waxedphp\Waxedphp\Php\Setters\AbstractSetter;
 
@@ -43,7 +43,7 @@ class ConfigChart extends AbstractSetter {
     //events
     'fontFamily', 'foreColor', 'group', 'height', 'id', 'locales', 'nonce',
     'offsetX', 'offsetY', 'parentHeightOffset', 'redrawOnParentResize',
-    'redrawOnWindowResize', 'selection', 'sparkline', 'stacked', 
+    'redrawOnWindowResize', 'selection', 'sparkline', 'stacked',
     'stackType', 'stackOnlyBar', 'toolbar', 'type', 'width', 'zoom'
   ];
 

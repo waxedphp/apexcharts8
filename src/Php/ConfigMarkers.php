@@ -1,12 +1,12 @@
 <?php
-namespace Waxedphp\Apexcharts\Php;
+namespace Waxedphp\Apexcharts8\Php;
 
 use \Waxedphp\Waxedphp\Php\Setters\AbstractSetter;
 
 class ConfigMarkers extends AbstractSetter {
 
   protected ?int $size = null;
-  
+
   protected ?string $colors = null;
   protected ?string $strokeColors = null;
   protected ?int $strokeWidth = null;

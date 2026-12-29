@@ -1,5 +1,5 @@
 <?php
-namespace Waxedphp\Apexcharts\Php;
+namespace Waxedphp\Apexcharts8\Php;
 
 use \Waxedphp\Waxedphp\Php\Setters\AbstractSetter;
 
@@ -8,7 +8,7 @@ class ConfigTheme extends AbstractSetter {
    protected ?string $mode = null;
    //'light';
    protected ?string $palette = null;
-   //: 'palette1', 
+   //: 'palette1',
 
   /**
    * allowed options

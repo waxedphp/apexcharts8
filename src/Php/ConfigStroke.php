@@ -1,17 +1,17 @@
 <?php
-namespace Waxedphp\Apexcharts\Php;
+namespace Waxedphp\Apexcharts8\Php;
 
 use \Waxedphp\Waxedphp\Php\Setters\AbstractSetter;
 
 class ConfigStroke extends AbstractSetter {
 
   protected ?bool $show = null;
-  
+
   protected ?string $curve = null;
   protected ?string $lineCap = null;
   protected ?int $width = null;
   protected ?int $dashArray = null;
-  
+
   protected ?string $colors = null;
   //onClick: undefined,
   //onDblClick: undefined,

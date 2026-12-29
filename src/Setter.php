@@ -1,5 +1,5 @@
 <?php
-namespace Waxedphp\Apexcharts;
+namespace Waxedphp\Apexcharts8;
 
 use \Waxedphp\Waxedphp\Php\Setters\AbstractSetter;
 
@@ -18,10 +18,10 @@ class Setter extends AbstractSetter {
   protected ?string $formatY = null;
   protected ?string $format = null;
   protected ?string $locale = null;
-  
+
   protected string $tooltipTheme = 'dark';
-  
-  
+
+
   public Php\ConfigChart $chart;
   public Php\ConfigMarkers $markers;
   public Php\ConfigStroke $stroke;
@@ -40,7 +40,7 @@ class Setter extends AbstractSetter {
   protected array $_allowedOptions = [
     'xUnit', 'yUnit', 'label', 'luxonX', 'momentX', 'formatX', 'formatY', 'format', 'locale'
   ];
-  
+
   /**
   * constructor
   *
@@ -106,7 +106,7 @@ class Setter extends AbstractSetter {
     }
     return array_values($a);
   }
-  
+
   function setTooltipTheme(string $theme) {
     $this->tooltipTheme = $theme;
     return $this;
@@ -129,7 +129,7 @@ class Setter extends AbstractSetter {
       $ts = $this->getTimeSeries();
       if (!empty($ts)) $a['TimeSeries'] = $ts;
     };
-    
+
     if (!empty($this->datasets)) {
       $a['series'] = array_values($this->datasets[0]);
       $a['labels'] = array_keys($this->datasets[0]);
@@ -137,9 +137,9 @@ class Setter extends AbstractSetter {
     if (!empty($this->labels)) {
       //$a['labels'] = $this->labels;
     };
-        
+
     $a['tooltipTheme'] = $this->tooltipTheme;
-    
+
     $a['config'] = [
       'xaxis' => [
         'type' => 'datetime',
